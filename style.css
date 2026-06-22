@@ -1,0 +1,141 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(
+        135deg,
+        #0f172a,
+        #1e3a8a,
+        #2563eb
+    );
+    padding:40px;
+}
+
+header{
+    text-align:center;
+    color:white;
+    margin-bottom:50px;
+}
+
+header h1{
+    font-size:3.5rem;
+    font-weight:700;
+    margin-bottom:15px;
+}
+
+#status{
+    display:inline-block;
+    background:rgba(255,255,255,.15);
+    padding:10px 20px;
+    border-radius:30px;
+    backdrop-filter:blur(10px);
+}
+
+.hero{
+    max-width:900px;
+    margin:0 auto 50px;
+    text-align:center;
+    color:white;
+}
+
+.hero h2{
+    font-size:2rem;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:1.1rem;
+    line-height:1.8;
+}
+
+.container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,.2);
+    border-radius:25px;
+    padding:25px;
+    color:white;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h2{
+    margin-bottom:20px;
+}
+
+textarea,
+input{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:12px;
+    margin-bottom:15px;
+    font-size:16px;
+}
+
+button{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:12px;
+    font-size:16px;
+    font-weight:bold;
+    background:white;
+    color:#1e3a8a;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.03);
+}
+
+ul{
+    list-style:none;
+}
+
+li{
+    background:rgba(255,255,255,.15);
+    padding:12px;
+    margin-top:10px;
+    border-radius:10px;
+}
+
+#result{
+    margin-top:15px;
+    font-size:22px;
+    font-weight:bold;
+}
+
+footer{
+    text-align:center;
+    color:white;
+    margin-top:50px;
+    opacity:.8;
+}
+.language-switcher{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    margin-top:20px;
+}
+
+.language-switcher button{
+    width:auto;
+    padding:10px 20px;
+    border-radius:30px;
+}ss

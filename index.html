@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyHub Offline</title>
+
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="style.css">
+
+    <meta name="theme-color" content="#1e3a8a">
+</head>
+
+<body>
+
+    <header>
+
+        <div class="language-switcher">
+            <button onclick="setLanguage('en')">🇬🇧 English</button>
+            <button onclick="setLanguage('fr')">🇫🇷 Français</button>
+        </div>
+
+        <h1 id="app-title">📚 StudyHub Offline</h1>
+
+        <p id="status">🟢 Online</p>
+
+    </header>
+
+    <section class="hero">
+
+        <h2 id="hero-title">
+            Smart Learning Without Internet
+        </h2>
+
+        <p id="hero-text">
+            StudyHub Offline helps students organize notes,
+            manage tasks and calculate academic performance
+            anytime, anywhere — even without Wi-Fi or mobile data.
+        </p>
+
+    </section>
+
+    <section class="hero">
+
+        <h2 id="assistant-title">
+            Your Personal Study Assistant
+        </h2>
+
+        <p id="assistant-text">
+            A fully offline study application designed
+            for students to manage notes, tasks and
+            academic performance anywhere.
+        </p>
+
+    </section>
+
+    <div class="container">
+
+        <!-- NOTES -->
+
+        <section class="card">
+
+            <h2 id="notes-title">📝 Notes</h2>
+
+            <textarea id="note"
+                placeholder="Write your notes here..."></textarea>
+
+            <button id="save-btn"
+                onclick="saveNote()">
+                Save
+            </button>
+
+        </section>
+
+        <!-- TO DO -->
+
+        <section class="card">
+
+            <h2 id="todo-title">✅ To-Do List</h2>
+
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="New task">
+
+            <button
+                id="add-task-btn"
+                onclick="addTask()">
+                Add
+            </button>
+
+            <ul id="taskList"></ul>
+
+        </section>
+
+        <!-- GPA -->
+
+        <section class="card">
+
+            <h2 id="gpa-title">
+                📊 GPA Calculator
+            </h2>
+
+            <input
+                type="number"
+                id="n1"
+                placeholder="Grade 1">
+
+            <input
+                type="number"
+                id="n2"
+                placeholder="Grade 2">
+
+            <input
+                type="number"
+                id="n3"
+                placeholder="Grade 3">
+
+            <button
+                id="calculate-btn"
+                onclick="calculateAverage()">
+                Calculate
+            </button>
+
+            <h3 id="result"></h3>
+
+        </section>
+
+    </div>
+
+    <footer id="footer-text">
+
+        Developed by Group 3 • 2026
+
+        <br>
+
+        Offline Web Application Project
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
